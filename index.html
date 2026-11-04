@@ -46,8 +46,9 @@
     .skip-link:focus { transform: translateY(0); }
     .site-header { position: sticky; top: 0; z-index: 20; background: #0b0f0eef; border-bottom: 1px solid #e1b98933; backdrop-filter: blur(16px); }
     .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-    .wordmark { flex-shrink: 0; text-decoration: none; font-family: var(--serif); font-size: 20px; line-height: 1.2; }
-    .wordmark span { display: block; margin-top: 5px; font-family: var(--sans); font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+    .wordmark { display: flex; align-items: center; gap: 12px; flex-shrink: 0; text-decoration: none; font-family: var(--serif); font-size: 20px; line-height: 1.2; }
+    .wordmark img { width: 56px; height: 42px; object-fit: contain; }
+    .wordmark .wordmark-tagline { display: block; margin-top: 5px; font-family: var(--sans); font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
     .nav-links { display: flex; flex-shrink: 0; align-items: center; gap: 30px; }
     .nav-links a { padding-block: 10px; text-decoration: none; font-size: 12px; color: var(--muted); }
     .nav-links a:hover { color: var(--text); }
@@ -188,8 +189,9 @@
       html { --header-height: 113px; }
       .wrap { width: calc(100% - 40px); }
       .header-inner { flex-wrap: wrap; gap: 8px 16px; padding-block: 15px 8px; }
-      .wordmark { font-size: 18px; }
-      .wordmark span { display: none; }
+      .wordmark { gap: 8px; font-size: 18px; }
+      .wordmark img { width: 40px; height: 30px; }
+      .wordmark .wordmark-tagline { display: none; }
       .announcement { flex: 1; padding-block: 0; text-align: right; }
       .nav-links { width: 100%; justify-content: space-between; gap: 10px; }
       .nav-links a { font-size: 11px; min-height: 44px; display: inline-flex; align-items: center; }
@@ -261,7 +263,10 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner wrap">
-      <a class="wordmark" href="#top" aria-label="BDNoble Books, back to top">BDNoble Books<span>Speculative Fiction</span></a>
+      <a class="wordmark" href="#top" aria-label="BDNoble Books, back to top">
+        <img src="publishing-logo.png" alt="" width="56" height="42" decoding="async">
+        <span>BDNoble Books<span class="wordmark-tagline">Speculative Fiction</span></span>
+      </a>
       <aside class="announcement" id="announcement" aria-label="Announcement" hidden>
         <p id="announcement-text"></p>
       </aside>
