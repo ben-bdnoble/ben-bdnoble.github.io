@@ -111,7 +111,8 @@
     .specimen-data dt { font-size: 9px; letter-spacing: .14em; color: var(--copper); text-transform: uppercase; }
     .specimen-data dd { margin: 5px 0 0; font-size: 12px; color: var(--muted); }
     .author-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 100px; }
-    .author-photo { width: min(100%, 220px); height: auto; margin-top: 30px; border: 1px solid var(--line); }
+    .author-photo { width: min(100%, 320px); height: auto; margin-top: 30px; border: 1px solid var(--line); }
+    .family-photo { display: block; width: min(100%, 220px); height: auto; margin: 30px auto 0; border: 1px solid var(--line); }
     .author-copy h2 { margin: 0 0 25px; }
     .author-copy .draft-label { margin-top: 24px; }
     .newsletter { padding-block: 0; }
@@ -420,7 +421,7 @@
       <div class="author-grid wrap">
         <div>
           <p class="eyebrow section-label">03 &nbsp; / &nbsp; The Author</p>
-          <img class="author-photo" src="noble-family.jpg" alt="Ben Noble with his wife, Amy, and their three children." loading="lazy" decoding="async">
+          <img class="author-photo" src="noble-ben-nov-2026.png" alt="Ben Noble outdoors in the evening light." width="544" height="800" loading="lazy" decoding="async">
         </div>
         <div class="author-copy">
           <h2 id="author-title">Ben Noble</h2>
@@ -428,6 +429,7 @@
             <p>Ben Noble is a computer engineer working in AI who has always had a heart for exploring the unknown. In his day job, he crafts creative solutions for previously unsolved problems; as a novelist, he applies that same curiosity to building worlds with entirely different rules and boundaries. Ben has spent years learning to weave compelling narratives to tell the stories that need to be told. THE REBEL OF MACHRINATH is the culmination of his desire to explore how life might be in a world of his own creation.</p>
             <p>Off the page, Ben lives with his wife, Amy, whom he married in 2013, and their three children: Ivy (born 2018), Felix (born 2019), and Gene (born 2023).</p>
           </div>
+          <img class="family-photo" src="noble-family-nov-2026.png" alt="Ben Noble with his wife, Amy, and their three children." width="544" height="832" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -529,8 +531,11 @@
       cover.src = config.bookCover.src;
       cover.alt = config.bookCover.alt;
       const photo = document.querySelector('.author-photo');
-      photo.src = config.familyPhoto.src;
-      photo.alt = config.familyPhoto.alt;
+      photo.src = config.authorPhoto.src;
+      photo.alt = config.authorPhoto.alt;
+      const familyPhoto = document.querySelector('.family-photo');
+      familyPhoto.src = config.familyPhoto.src;
+      familyPhoto.alt = config.familyPhoto.alt;
 
       document.querySelector('#announcement-text').textContent = config.announcement.text;
       document.querySelector('#announcement').hidden =

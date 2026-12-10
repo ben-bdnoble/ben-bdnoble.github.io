@@ -8,8 +8,12 @@ window.SITE_CONFIG = {
     src: "cover.jpg",
     alt: "The Rebel of Machrinath book cover, written by Ben Noble."
   },
+  authorPhoto: {
+    src: "noble-ben-nov-2026.png",
+    alt: "Ben Noble outdoors in the evening light."
+  },
   familyPhoto: {
-    src: "noble-family.jpg",
+    src: "noble-family-nov-2026.png",
     alt: "Ben Noble with his wife, Amy, and their three children."
   },
 
