@@ -1,9 +1,9 @@
-###One Sentence Summary
+### One Sentence Summary
 
 I came to heal, not to fight a kingdom. Then I found out the sickness was part of the plan. Now every answer I uncover pushes me toward a rebellion, a lie, or a war I never wanted.
 
 
-###3rd person summary
+### 3rd person summary
 
 Brevis once believed careful work and compassion could change a broken system from the inside. Then the city of Pyre taught him otherwise. The hospital he serves, the king he must answer to, and the rebellion gathering in the dark all want something from him - and none of them will spare the people he loves.
 
